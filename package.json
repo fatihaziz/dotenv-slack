@@ -2,6 +2,7 @@
   "name": "dotenv-slack",
   "description": "Share ENV App to your team via slack channel with slack bot webhook.",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE.md",
   "private": true,
   "scripts": {
     "env:bc": "node dotenv-slack.js"
